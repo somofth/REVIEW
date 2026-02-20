@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF3B30;
+  --font-sans: 'Suit', 'Pretendard', sans-serif;
+}
+
+/* Custom Alwayz Style */
+body {
+  background-color: #f9f9f9;
+  font-family: var(--font-sans);
+}
+
+/* Scrollbar hiding if needed */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
